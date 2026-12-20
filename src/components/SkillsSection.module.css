@@ -1,0 +1,17 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 9.1pt;
+  line-height: var(--lh-body);
+  color: var(--body);
+}
+
+.row {
+  margin: 0;
+}
+
+.category {
+  font-weight: 600;
+  color: var(--ink);
+}

@@ -1,0 +1,55 @@
+.entry {
+  display: flex;
+  flex-direction: column;
+}
+
+.roles {
+  margin: 0 0 5px;
+  font-size: 9.2pt;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--accent);
+}
+
+.roleNote {
+  font-weight: 400;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bullets {
+  margin: 0;
+  padding-left: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 9pt;
+  line-height: var(--lh-body);
+  color: var(--body);
+}
+
+.bullets li {
+  text-wrap: pretty;
+}
+
+.bullets li::marker {
+  color: var(--accent);
+}
+
+.stack {
+  margin: 6px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pill {
+  font-size: 7.8pt;
+  font-weight: 500;
+  line-height: 1.2;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #f6f2f1;
+  border: 1px solid #e6dedc;
+  color: #4a3f41;
+}

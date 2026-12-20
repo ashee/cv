@@ -1,0 +1,51 @@
+.shell {
+  padding: 28px 16px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.blockRuler {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: calc(var(--page-width) - (2 * var(--page-margin-x)));
+  display: flex;
+  flex-direction: column;
+  gap: var(--block-gap);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.pageHeightRuler {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100mm;
+  height: calc(var(--page-height) - (2 * var(--page-margin-y)) - var(--footer-height));
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 820px) {
+  .shell {
+    padding: 12px 10px 32px;
+    gap: 14px;
+  }
+}
+
+@media print {
+  .blockRuler,
+  .pageHeightRuler {
+    display: none !important;
+  }
+
+  .shell {
+    padding: 0;
+    gap: 0;
+    display: block;
+  }
+}

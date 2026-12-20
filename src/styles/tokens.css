@@ -1,0 +1,24 @@
+:root {
+  /* Oxblood Print palette (prints cleanly as dark charcoal in B&W) */
+  --paper: #ffffff;
+  --desk: #f4f2f0;
+  --ink: #171717;
+  --body: #333333;
+  --muted: #6b6b6b;
+  --accent: #6b1d2a;
+  --rule: #e5e0dc;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --lh-display: 1.15;
+  --lh-heading: 1.25;
+  --lh-body: 1.42;
+
+  /* A4 sheet geometry */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-margin-x: 14.5mm;
+  --page-margin-y: 11.5mm;
+  --footer-height: 6mm;
+  --block-gap: 10px;
+}
