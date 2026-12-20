@@ -4,6 +4,7 @@
   "ignorePatterns": [
     "dist/**",
     "docs/**",
+    "evidence/**",
     "cv.md",
     "package-lock.json",
     "pnpm-lock.yaml",
