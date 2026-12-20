@@ -1,0 +1,38 @@
+{
+  "name": "yun-long-chong-cv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:all": "npm run build && npm run pdf",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --deny-warnings src scripts vite.config.ts",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pdf": "node scripts/generate-pdf.mjs",
+    "pdf:screenshots": "node scripts/generate-pdf.mjs --screenshots",
+    "pdf:install": "playwright install chromium",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm test && npm run build:all"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "playwright": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

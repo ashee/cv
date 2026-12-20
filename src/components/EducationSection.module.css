@@ -1,0 +1,20 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.degree {
+  margin: 0;
+  font-size: 9.3pt;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--body);
+}
+
+.highlight {
+  margin: 0;
+  font-size: 8.9pt;
+  line-height: 1.4;
+  color: var(--muted);
+}
